@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2000" role="img" aria-label="Conceptual placeholder">
+  <rect width="1600" height="2000" fill="#EAE6DE"/>
+  <rect x="160" y="300" width="1280" height="1400" fill="#C9BDAA"/>
+  <rect x="360" y="520" width="880" height="960" fill="#EAE6DE"/>
+  <rect x="520" y="720" width="560" height="560" fill="#77756D" opacity="0.32"/>
+  <path d="M160 1700H1440" stroke="#252622" stroke-width="3"/>
+  <path d="M360 520V1480" stroke="#252622" stroke-width="2" opacity="0.35"/>
+  <path d="M1240 520V1480" stroke="#252622" stroke-width="2" opacity="0.35"/>
+  <rect x="160" y="300" width="1280" height="1400" fill="none" stroke="#252622" stroke-width="2"/>
+</svg>

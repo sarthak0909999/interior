@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Original editorial visual">
+  <defs>
+    <linearGradient id="quietField" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAE6DE"/>
+      <stop offset="1" stop-color="#C9BDAA"/>
+    </linearGradient>
+    <linearGradient id="quietShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11120F" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#11120F" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#quietField)"/>
+  <rect x="0" y="900" width="1200" height="600" fill="#C9BDAA" opacity="0.55"/>
+  <rect x="180" y="240" width="840" height="660" fill="#EAE6DE"/>
+  <rect x="320" y="420" width="560" height="300" fill="#77756D" opacity="0.22"/>
+  <rect x="420" y="980" width="360" height="140" fill="#C9BDAA" opacity="0.6"/>
+  <path d="M180 900H1020" stroke="#252622" stroke-width="3"/>
+  <path d="M320 420V900" stroke="#252622" stroke-width="2" opacity="0.3"/>
+  <path d="M880 420V900" stroke="#252622" stroke-width="2" opacity="0.3"/>
+  <rect width="1200" height="1500" fill="url(#quietShade)"/>
+</svg>

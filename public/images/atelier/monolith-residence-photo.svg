@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Original editorial visual">
+  <defs>
+    <linearGradient id="monoStone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9BDAA"/>
+      <stop offset="1" stop-color="#77756D"/>
+    </linearGradient>
+    <radialGradient id="monoLight" cx="0.35" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#EAE6DE" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#11120F" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="#EAE6DE"/>
+  <rect x="140" y="160" width="920" height="1180" fill="url(#monoStone)"/>
+  <rect x="260" y="320" width="680" height="900" fill="#C9BDAA" opacity="0.38"/>
+  <rect x="420" y="560" width="360" height="480" fill="#11120F" opacity="0.42"/>
+  <rect x="520" y="680" width="160" height="240" fill="#EAE6DE" opacity="0.18"/>
+  <path d="M140 1340H1060" stroke="#11120F" stroke-width="3"/>
+  <path d="M260 320V1220" stroke="#11120F" stroke-width="2" opacity="0.35"/>
+  <path d="M940 320V1220" stroke="#11120F" stroke-width="2" opacity="0.35"/>
+  <rect x="140" y="160" width="920" height="1180" fill="url(#monoLight)"/>
+</svg>

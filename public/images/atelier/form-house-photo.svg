@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Original editorial visual">
+  <defs>
+    <linearGradient id="formSand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAE6DE"/>
+      <stop offset="1" stop-color="#C9BDAA"/>
+    </linearGradient>
+    <linearGradient id="formShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#252622" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#11120F" stop-opacity="0.48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#formSand)"/>
+  <rect x="120" y="240" width="960" height="1040" fill="#C9BDAA"/>
+  <rect x="280" y="420" width="640" height="720" fill="#EAE6DE"/>
+  <rect x="400" y="560" width="400" height="400" fill="#77756D" opacity="0.32"/>
+  <rect x="400" y="560" width="400" height="400" fill="none" stroke="#252622" stroke-width="2" opacity="0.45"/>
+  <path d="M120 1280H1080" stroke="#252622" stroke-width="3"/>
+  <path d="M280 420V1140" stroke="#252622" stroke-width="2" opacity="0.35"/>
+  <path d="M920 420V1140" stroke="#252622" stroke-width="2" opacity="0.35"/>
+  <rect x="120" y="240" width="960" height="1040" fill="none" stroke="#252622" stroke-width="2"/>
+  <rect width="1200" height="1500" fill="url(#formShade)"/>
+</svg>

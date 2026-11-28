@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="Conceptual placeholder">
+  <rect width="1600" height="1200" fill="#EAE6DE"/>
+  <rect x="0" y="180" width="1600" height="840" fill="#77756D" opacity="0.5"/>
+  <rect x="240" y="300" width="1120" height="600" fill="#C9BDAA" opacity="0.35"/>
+  <path d="M240 900H1360" stroke="#11120F" stroke-width="3"/>
+  <path d="M480 300V900" stroke="#11120F" stroke-width="2" opacity="0.4"/>
+  <path d="M1120 300V900" stroke="#11120F" stroke-width="2" opacity="0.4"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="Original editorial visual">
+  <defs>
+    <linearGradient id="studioPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAE6DE"/>
+      <stop offset="1" stop-color="#C9BDAA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#studioPaper)"/>
+  <rect x="140" y="160" width="1320" height="880" fill="#EAE6DE" opacity="0.65"/>
+  <path d="M220 300H1380V900H220Z" fill="none" stroke="#252622" stroke-width="2" opacity="0.45"/>
+  <path d="M300 380H700V760H300Z" fill="#C9BDAA" opacity="0.45"/>
+  <path d="M760 380H1300V760H760Z" fill="#77756D" opacity="0.22"/>
+  <path d="M300 460H700" stroke="#252622" stroke-width="2"/>
+  <path d="M300 540H620" stroke="#252622" stroke-width="2"/>
+  <path d="M300 620H540" stroke="#252622" stroke-width="2"/>
+  <path d="M820 430H1240" stroke="#252622" stroke-width="2" opacity="0.55"/>
+  <path d="M820 520H1160" stroke="#252622" stroke-width="2" opacity="0.45"/>
+  <path d="M820 610H1080" stroke="#252622" stroke-width="2" opacity="0.35"/>
+  <rect x="180" y="1040" width="260" height="80" fill="#C9BDAA" opacity="0.6"/>
+  <rect x="500" y="1040" width="180" height="80" fill="#77756D" opacity="0.35"/>
+  <rect x="740" y="1040" width="220" height="80" fill="#252622" opacity="0.25"/>
+</svg>
