@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "Spaces shaped by intention.",
   description:
     "ATELIER is a fictional luxury architecture and interior design studio exploring the relationship between space, material and light.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://interior-wn3u.vercel.app",
   email: process.env.NEXT_PUBLIC_STUDIO_EMAIL ?? "hello@atelier.example",
   instagramUrl: process.env.NEXT_PUBLIC_INSTAGRAM_URL ?? "https://www.instagram.com/",
   fictionalNotice:

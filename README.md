@@ -58,7 +58,7 @@ Fictional project slugs:
 Copy `.env.example` to `.env.local` and adjust. Secrets must not be committed.
 
 ```bash
-NEXT_PUBLIC_SITE_URL=http://localhost:3000
+NEXT_PUBLIC_SITE_URL=https://interior-wn3u.vercel.app
 NEXT_PUBLIC_STUDIO_EMAIL=hello@atelier.example
 NEXT_PUBLIC_INSTAGRAM_URL=https://www.instagram.com/
 STUDIO_ENQUIRY_WEBHOOK_URL=
